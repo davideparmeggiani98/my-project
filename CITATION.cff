@@ -6,11 +6,10 @@ authors:
   - family-names: Parmeggiani
     given-names: Davide
 license: MIT
-# TODO: replace the placeholders once the GitHub repository and the Zenodo record exist.
-repository-code: "https://github.com/<user>/<repository>"
+repository-code: "https://github.com/davideparmeggiani98/my-project"
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.XXXXXXX"
+    value: "10.5281/zenodo.25085317"
     description: "Zenodo archive of the input data and the largest outputs"
 keywords:
   - statistical downscaling
