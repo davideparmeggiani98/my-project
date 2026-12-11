@@ -1,0 +1,20 @@
+# Environment of the data-preparation scripts (not used on the cluster, versions not pinned).
+#   conda env create -f environment_data_prep.yml
+#   conda activate srdrn-data
+# xesmf (MERIDA regridding) is available only from conda-forge.
+name: srdrn-data
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - numpy
+  - pandas
+  - xarray
+  - netcdf4
+  - matplotlib
+  - geopandas
+  - shapely
+  - pyproj
+  - rasterio
+  - xesmf
+  - cdsapi

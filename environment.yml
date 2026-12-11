@@ -1,0 +1,14 @@
+# Environment of Milan_downscaling and Transferability_test_Po_valley.
+#   conda env create -f environment.yml
+#   conda activate srdrn
+# Same set-up as the thesis runs: Python 3.10 from conda, every package from pip
+# with the versions of the cluster (requirements.txt): TensorFlow 2.17.0, Keras 3.12.4.
+# The scripts in Data_preparation/ use their own environment (Data_preparation/environment_data_prep.yml).
+name: srdrn
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+      - -r requirements.txt

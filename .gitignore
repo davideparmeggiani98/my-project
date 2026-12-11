@@ -1,0 +1,39 @@
+# Large input files: download them from Zenodo (see README.md)
+Transferability_test_Po_valley/ERA5_LST_1986_2020_clipped_Po_valley.nc
+Transferability_test_Po_valley/MER_HRES_t2m_lst_1986_2020_clipped_Po_valley.nc
+
+# Working folder of the data-preparation scripts
+Data_preparation/work/
+
+# Station data (Zenodo archive) and Po Valley tile outputs (Zenodo archive)
+Milan_downscaling/station_data/*
+!Milan_downscaling/station_data/station_bias_correction/
+Transferability_test_Po_valley/transfer_from_milan/valley_tiles_2014_2020/*.npy
+Transferability_test_Po_valley/transfer_from_milan/valley_tiles_2014_2020/*.nc
+
+# Outputs of the model trained on the whole Po Valley (Zenodo archive; files of ~190 MB)
+Transferability_test_Po_valley/Po_valley_from_scratch/*.nc
+Transferability_test_Po_valley/Po_valley_from_scratch/*.npy
+Transferability_test_Po_valley/Po_valley_from_scratch/quantile_mapping_*.npz
+Transferability_test_Po_valley/Po_valley_from_scratch/eval_*/
+Transferability_test_Po_valley/Po_valley_from_scratch/feature_importance/
+
+# Credentials and personal notes
+.cdsapirc
+*.netrc
+Instructions.txt
+
+# Python and OS files
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Run logs and figures written by the pipelines
+*/plots/
+*/*/plots/
+*.out
+*.err
+logs/

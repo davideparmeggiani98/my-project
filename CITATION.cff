@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this code, the trained models or the predictions, please cite the thesis below."
+title: "SRDRN-RCAB-MCD: deep learning downscaling of 2 m air temperature over Milan and the Po Valley"
+type: software
+authors:
+  - family-names: Parmeggiani
+    given-names: Davide
+license: MIT
+# TODO: replace the placeholders once the GitHub repository and the Zenodo record exist.
+repository-code: "https://github.com/<user>/<repository>"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.XXXXXXX"
+    description: "Zenodo archive of the input data and the largest outputs"
+keywords:
+  - statistical downscaling
+  - deep learning
+  - air temperature
+  - urban heat island
+  - Monte Carlo Dropout
+  - Po Valley
+preferred-citation:
+  type: thesis
+  title: "Deep Learning Downscaling of Air Temperature to Assess Urbanization in the Po Valley via the UHI"
+  authors:
+    - family-names: Parmeggiani
+      given-names: Davide
+  thesis-type: "PhD thesis"
+  institution:
+    name: "University of Modena and Reggio Emilia"
+  year: 2026
